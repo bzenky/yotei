@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Builds the Orca theme plugin in orca/ from the VS Code themes in visual-studio-code/themes.
 // Run from anywhere: node tools/build-orca-theme.mjs
-// Then check it with: orca plugin validate orca
+// Then render the images with: node tools/render-orca-cover.mjs
+// And check it with: orca plugin validate orca
 
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -16,11 +17,14 @@ const PLUGIN = {
   manifestVersion: 2,
   id: 'yotei-theme',
   name: 'Yotei',
-  version: vscodePackage.version,
+  // Bump for every release: Orca never reinstalls a released version with different files.
+  version: '1.3.1',
   execution: 'data',
   description: 'Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight and Yotei Dawn, with matching syntax and terminal colors.',
   license: 'MIT',
   repository: 'https://github.com/bzenky/yotei',
+  icon: 'images/icon.png',
+  cover: { path: 'images/cover.png', alt: 'Yotei, Yotei Midnight and Yotei Dawn in an editor with a terminal' },
   engines: { orca: '>=1.4.246' }
 }
 
