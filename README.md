@@ -24,6 +24,7 @@ Yotei is a cross-application theme that started in Visual Studio Code and now br
 | Windows Terminal | [`windows-terminal/`](windows-terminal/) | [Install guide](windows-terminal/README.md) |
 | Kitty | [`kitty/`](kitty/) | Available in `kitten themes` · [Install guide](kitty/README.md) |
 | Slack | [`slack/`](slack/) | [Install guide](slack/README.md) |
+| Orca | [`orca/`](orca/) | [Install guide](orca/README.md) |
 
 Yotei, Yotei Midnight, and Yotei Dawn are available in Kitty's public theme
 collection. Run `kitten themes --cache-age 0` inside Kitty, then search for
