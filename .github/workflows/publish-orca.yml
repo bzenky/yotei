@@ -1,0 +1,58 @@
+# Publishes orca/ to bzenky/yotei-orca, the repository Orca's plugin directory lists.
+# A new version in orca/orca-plugin.json also gets its vX.Y.Z tag there, which releases it.
+# Needs the ORCA_REPO_TOKEN secret: a fine-grained token with Contents read and write on
+# bzenky/yotei-orca only.
+name: Publish Orca plugin
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - orca/**
+      - tools/build-orca-theme.mjs
+      - visual-studio-code/themes/**
+  workflow_dispatch:
+
+concurrency:
+  group: publish-orca
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check orca/ matches the VS Code themes
+        run: |
+          node tools/build-orca-theme.mjs
+          if ! git diff --exit-code -- orca; then
+            echo "::error::orca/ is out of date. Run node tools/build-orca-theme.mjs and commit the result."
+            exit 1
+          fi
+
+      - name: Push orca/ to yotei-orca
+        env:
+          ORCA_REPO_TOKEN: ${{ secrets.ORCA_REPO_TOKEN }}
+        run: |
+          remote="https://x-access-token:${ORCA_REPO_TOKEN}@github.com/bzenky/yotei-orca.git"
+          git subtree split --prefix=orca -b orca-plugin
+          git push "$remote" orca-plugin:main
+
+          version="v$(node -p "require('./orca/orca-plugin.json').version")"
+          if git ls-remote --exit-code --tags "$remote" "refs/tags/$version" >/dev/null; then
+            echo "$version is already released; updated main only."
+          else
+            git tag "$version" orca-plugin
+            git push "$remote" "refs/tags/$version"
+            echo "Released $version to bzenky/yotei-orca."
+          fi
