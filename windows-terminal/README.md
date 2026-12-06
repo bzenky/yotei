@@ -18,5 +18,5 @@
 
 - Open settings.json of Windows Terminal
 - Find key "schemes"
-- Copy and paste the object inside theme.json file in "schemes"
-- Now you can select this theme inside profile appearance in configuration, or find your profile inside settings.json and add `"colorScheme": "Yotei`
+- Copy the objects from [`theme.json`](theme.json) into "schemes". It has three: Yotei, Yotei Midnight and Yotei Dawn. Copy only the ones you want.
+- Now you can select the theme inside profile appearance in configuration, or find your profile inside settings.json and add `"colorScheme": "Yotei"` (or `"Yotei Midnight"`, `"Yotei Dawn"`)

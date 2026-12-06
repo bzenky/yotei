@@ -1,0 +1,131 @@
+{
+  "$comment": "Single source for Yotei terminal and accent colors. Edit here, then run: node tools/build-palette.mjs",
+  "variants": [
+    {
+      "id": "yotei",
+      "name": "Yotei",
+      "appearance": "dark",
+      "accent": {
+        "primary": "#CC65FF",
+        "highlight": "#FD4200"
+      },
+      "chrome": {
+        "border": "#4D4352",
+        "tabBar": "#20031d",
+        "tabActive": "#211925",
+        "tabInactive": "#20031d",
+        "tabInactiveText": "#789EBB"
+      },
+      "terminal": {
+        "background": "#222230",
+        "foreground": "#F2F2F2",
+        "cursor": "#E9E9F4",
+        "cursorText": "#222230",
+        "selectionBackground": "#44475A",
+        "selectionForeground": "#F2F2F2",
+        "ansi": {
+          "black": "#282936",
+          "red": "#EA51B2",
+          "green": "#FD4200",
+          "yellow": "#77cdff",
+          "blue": "#62D6E8",
+          "magenta": "#de71ff",
+          "cyan": "#A1EFE4",
+          "white": "#E9E9F4",
+          "brightBlack": "#626483",
+          "brightRed": "#EA51B2",
+          "brightGreen": "#EBFF87",
+          "brightYellow": "#4351a1",
+          "brightBlue": "#e462e8",
+          "brightMagenta": "#B45BCF",
+          "brightCyan": "#A1EFE4",
+          "brightWhite": "#F7F7FB"
+        }
+      }
+    },
+    {
+      "id": "yotei-midnight",
+      "name": "Yotei Midnight",
+      "appearance": "dark",
+      "accent": {
+        "primary": "#CC65FF",
+        "highlight": "#FD4200"
+      },
+      "chrome": {
+        "border": "#2F2635",
+        "tabBar": "#0D0710",
+        "tabActive": "#120D15",
+        "tabInactive": "#0F0A12",
+        "tabInactiveText": "#789EBB"
+      },
+      "terminal": {
+        "background": "#120D15",
+        "foreground": "#F2F2F2",
+        "cursor": "#E9E9F4",
+        "cursorText": "#120D15",
+        "selectionBackground": "#44475A",
+        "selectionForeground": "#F2F2F2",
+        "ansi": {
+          "black": "#282936",
+          "red": "#EA51B2",
+          "green": "#FD4200",
+          "yellow": "#77cdff",
+          "blue": "#62D6E8",
+          "magenta": "#de71ff",
+          "cyan": "#A1EFE4",
+          "white": "#E9E9F4",
+          "brightBlack": "#626483",
+          "brightRed": "#EA51B2",
+          "brightGreen": "#EBFF87",
+          "brightYellow": "#4351a1",
+          "brightBlue": "#e462e8",
+          "brightMagenta": "#B45BCF",
+          "brightCyan": "#A1EFE4",
+          "brightWhite": "#F7F7FB"
+        }
+      }
+    },
+    {
+      "id": "yotei-dawn",
+      "name": "Yotei Dawn",
+      "appearance": "light",
+      "accent": {
+        "primary": "#8117C7",
+        "highlight": "#FD4200"
+      },
+      "chrome": {
+        "border": "#E9C6DD",
+        "tabBar": "#F2DDEB",
+        "tabActive": "#FFF7FB",
+        "tabInactive": "#F7EAF3",
+        "tabInactiveText": "#7A687F"
+      },
+      "terminal": {
+        "background": "#FFF7FB",
+        "foreground": "#35263D",
+        "cursor": "#35263D",
+        "cursorText": "#FFF7FB",
+        "selectionBackground": "#E8C4F4",
+        "selectionForeground": "#35263D",
+        "ansi": {
+          "black": "#35263D",
+          "red": "#B13A85",
+          "green": "#5D7F16",
+          "yellow": "#9A4A00",
+          "blue": "#256D85",
+          "magenta": "#8117C7",
+          "cyan": "#347F73",
+          "white": "#F2DDEB",
+          "brightBlack": "#8A748F",
+          "brightRed": "#B13A85",
+          "brightGreen": "#4F7A1F",
+          "brightYellow": "#B54800",
+          "brightBlue": "#2B7F9F",
+          "brightMagenta": "#9F3BBF",
+          "brightCyan": "#2A8C7A",
+          "brightWhite": "#FFF7FB"
+        }
+      }
+    }
+  ]
+}
