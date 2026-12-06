@@ -1,6 +1,6 @@
 id = "yotei-theme"
 name = "Yotei Theme"
-version = "0.1.0"
+version = "0.1.1"
 schema_version = 1
 authors = ["Zenky <bzenky@gmail.com>"]
 description = "Purple-red dawn colors for Zed, with Yotei, Midnight, and Dawn variants."

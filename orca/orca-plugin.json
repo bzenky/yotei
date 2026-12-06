@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "yotei-theme",
   "name": "Yotei",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "execution": "data",
   "description": "Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight and Yotei Dawn, with matching syntax and terminal colors.",
   "license": "MIT",

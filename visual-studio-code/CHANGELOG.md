@@ -1,5 +1,12 @@
 # Change Log
 
+## [1.3.1]
+
+- Terminal colors for Yotei and Yotei Midnight:
+    - Cyan is now darker (#18BAA3), so it differs from bright cyan
+    - Bright red is now a lighter pink (#F48ACD), so it differs from red
+    - Bright yellow is now lighter (#8A92D6), so it is readable on the dark background
+
 ## [1.3.0]
 
 - New theme variant available:

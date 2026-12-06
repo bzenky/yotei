@@ -18,7 +18,7 @@ const PLUGIN = {
   id: 'yotei-theme',
   name: 'Yotei',
   // Bump for every release: Orca never reinstalls a released version with different files.
-  version: '1.3.1',
+  version: '1.3.2',
   execution: 'data',
   description: 'Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight and Yotei Dawn, with matching syntax and terminal colors.',
   license: 'MIT',
