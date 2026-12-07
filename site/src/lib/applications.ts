@@ -1,6 +1,6 @@
 import yoteiTheme from "../../../visual-studio-code/themes/yotei-color-theme.json";
-import chromeManifest from "../../../google-chrome/manifest.json";
-import firefoxManifest from "../../../firefox/manifest.json";
+import chromeManifest from "../../../google-chrome/yotei/manifest.json";
+import firefoxManifest from "../../../firefox/yotei/manifest.json";
 import terminalTheme from "../../../windows-terminal/theme.json";
 import kittyTheme from "../../../kitty/yotei.conf?raw";
 

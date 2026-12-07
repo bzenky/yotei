@@ -1,4 +1,4 @@
-# Fails when a generated theme file no longer matches palette.json.
+# Fails when a generated theme file no longer matches palette.json, or the site no longer builds.
 name: Check palette
 
 on:
@@ -18,3 +18,19 @@ jobs:
         with:
           node-version: 22
       - run: node tools/build-palette.mjs --check
+
+  # The site imports theme files from across the repo, so moving one can break its build.
+  site:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+      - run: npm run build
