@@ -1,0 +1,29 @@
+{
+  "name": "Yotei Dawn",
+  "manifest_version": 2,
+  "version": "3.1",
+  "description": "Yotei Dawn, a theme inspired by a purple/red sky at dawn.",
+  "theme": {
+    "images": {
+      "theme_frame": "icon.png"
+    },
+    "colors": {
+      "frame": "#F2DDEB",
+      "toolbar": "#FFF7FB",
+      "tab_selected": "#FFF7FB",
+      "tab_text": "#8117C7",
+      "tab_background_text": "#7A687F",
+      "tab_line": "#FD4200",
+      "bookmark_text": "#8117C7",
+      "toolbar_field": "#F9EAF4",
+      "toolbar_field_text": "#35263D",
+      "popup": "#FFF7FB",
+      "popup_text": "#35263D"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yotei-dawn@zenky"
+    }
+  }
+}

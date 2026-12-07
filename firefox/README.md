@@ -18,3 +18,7 @@
 
 - Search for Yotei in Firefox Add-ons
 - Or go directly for it <a href="https://addons.mozilla.org/pt-BR/firefox/addon/yotei">link</a>
+
+Yotei Midnight and Yotei Dawn are not on Firefox Add-ons yet. To try one, open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select `manifest.json` in the [`yotei-midnight`](yotei-midnight/) or [`yotei-dawn`](yotei-dawn/) folder.
+
+The manifests are generated from [`palette.json`](../palette.json). Edit the palette, then run `node tools/build-palette.mjs`.

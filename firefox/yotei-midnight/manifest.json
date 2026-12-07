@@ -1,0 +1,29 @@
+{
+  "name": "Yotei Midnight",
+  "manifest_version": 2,
+  "version": "3.1",
+  "description": "Yotei Midnight, a theme inspired by a purple/red sky at dawn.",
+  "theme": {
+    "images": {
+      "theme_frame": "icon.png"
+    },
+    "colors": {
+      "frame": "#0D0710",
+      "toolbar": "#120D15",
+      "tab_selected": "#120D15",
+      "tab_text": "#CC65FF",
+      "tab_background_text": "#789EBB",
+      "tab_line": "#FD4200",
+      "bookmark_text": "#CC65FF",
+      "toolbar_field": "#24182C",
+      "toolbar_field_text": "#F2F2F2",
+      "popup": "#120D15",
+      "popup_text": "#F2F2F2"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yotei-midnight@zenky"
+    }
+  }
+}

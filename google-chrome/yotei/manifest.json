@@ -1,0 +1,75 @@
+{
+  "name": "Yotei",
+  "version": "2.1",
+  "description": "Yotei, a theme inspired by a purple/red sky at dawn.",
+  "manifest_version": 3,
+  "theme": {
+    "colors": {
+      "frame": [
+        32,
+        3,
+        29
+      ],
+      "frame_inactive": [
+        32,
+        3,
+        29
+      ],
+      "toolbar": [
+        33,
+        25,
+        37
+      ],
+      "background_tab": [
+        59,
+        42,
+        69
+      ],
+      "background_tab_inactive": [
+        59,
+        42,
+        69
+      ],
+      "tab_text": [
+        204,
+        101,
+        255
+      ],
+      "tab_background_text": [
+        120,
+        158,
+        187
+      ],
+      "bookmark_text": [
+        204,
+        101,
+        255
+      ],
+      "omnibox_background": [
+        59,
+        42,
+        69
+      ],
+      "omnibox_text": [
+        242,
+        242,
+        242
+      ],
+      "ntp_background": [
+        33,
+        25,
+        37
+      ],
+      "ntp_text": [
+        242,
+        242,
+        242
+      ],
+      "ntp_link": [
+        204,
+        101,
+        255
+      ]
+    }
+  }
+}

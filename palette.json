@@ -11,6 +11,7 @@
       },
       "chrome": {
         "border": "#4D4352",
+        "field": "#3B2A45",
         "tabBar": "#20031d",
         "tabActive": "#211925",
         "tabInactive": "#20031d",
@@ -53,6 +54,7 @@
       },
       "chrome": {
         "border": "#2F2635",
+        "field": "#24182C",
         "tabBar": "#0D0710",
         "tabActive": "#120D15",
         "tabInactive": "#0F0A12",
@@ -95,6 +97,7 @@
       },
       "chrome": {
         "border": "#E9C6DD",
+        "field": "#F9EAF4",
         "tabBar": "#F2DDEB",
         "tabActive": "#FFF7FB",
         "tabInactive": "#F7EAF3",
