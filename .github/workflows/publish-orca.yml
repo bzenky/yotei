@@ -1,5 +1,6 @@
 # Publishes orca/ to bzenky/yotei-orca, the repository Orca's plugin directory lists.
-# A new version in orca/orca-plugin.json also gets its vX.Y.Z tag there, which releases it.
+# A new version in orca/orca-plugin.json also gets its vX.Y.Z tag there, which releases it,
+# and a GitHub release with that version's notes from orca/CHANGELOG.md.
 # Needs the ORCA_REPO_TOKEN secret: a fine-grained token with Contents read and write on
 # bzenky/yotei-orca only.
 name: Publish Orca plugin
@@ -42,6 +43,16 @@ jobs:
             exit 1
           fi
 
+      - name: Read the release notes from the changelog
+        run: |
+          version="$(node -p "require('./orca/orca-plugin.json').version")"
+          awk -v heading="## [$version]" '/^## /{found = ($0 == heading); next} found' orca/CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          if ! grep -q '[^[:space:]]' "$RUNNER_TEMP/notes.md"; then
+            echo "::error::orca/CHANGELOG.md has no notes under \"## [$version]\"."
+            exit 1
+          fi
+          echo "VERSION=v$version" >> "$GITHUB_ENV"
+
       - name: Push orca/ to yotei-orca
         env:
           ORCA_REPO_TOKEN: ${{ secrets.ORCA_REPO_TOKEN }}
@@ -50,11 +61,22 @@ jobs:
           git subtree split --prefix=orca -b orca-plugin
           git push "$remote" orca-plugin:main
 
-          version="v$(node -p "require('./orca/orca-plugin.json').version")"
-          if git ls-remote --exit-code --tags "$remote" "refs/tags/$version" >/dev/null; then
-            echo "$version is already released; updated main only."
+          if git ls-remote --exit-code --tags "$remote" "refs/tags/$VERSION" >/dev/null; then
+            echo "$VERSION is already released; updated main only."
           else
-            git tag "$version" orca-plugin
-            git push "$remote" "refs/tags/$version"
-            echo "Released $version to bzenky/yotei-orca."
+            git tag "$VERSION" orca-plugin
+            git push "$remote" "refs/tags/$VERSION"
+            echo "Tagged $VERSION in bzenky/yotei-orca."
+          fi
+
+      # Separate from the tag, so a rerun still creates the release if only this step failed.
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.ORCA_REPO_TOKEN }}
+          GH_REPO: bzenky/yotei-orca
+        run: |
+          if gh release view "$VERSION" >/dev/null 2>&1; then
+            echo "$VERSION already has a GitHub release."
+          else
+            gh release create "$VERSION" --verify-tag --title "$VERSION" --notes-file "$RUNNER_TEMP/notes.md" --generate-notes
           fi
