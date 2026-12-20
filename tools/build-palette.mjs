@@ -1,19 +1,21 @@
 #!/usr/bin/env node
-// Generates every palette-driven theme from palette.json, the single source for Yotei's terminal,
-// accent and window colors. Writes Kitty, Windows Terminal, and the Chrome and Firefox themes (one
-// folder per variant, since each store listing holds one theme), fills the generated block in the
-// Slack README, and updates the terminal keys inside the VS Code and Zed themes (their other keys
-// stay hand-written).
+// Generates every Yotei theme from palette.json, the single source for its colors. Writes VS Code,
+// Zed, Kitty, Windows Terminal, and the Chrome and Firefox themes (one folder per variant, since
+// each store listing holds one theme), and fills the generated block in the Slack README.
 //   node tools/build-palette.mjs           write the files
 //   node tools/build-palette.mjs --check   exit 1 if any file is out of date
 // Orca reads the VS Code themes, so run node tools/build-orca-theme.mjs afterwards.
+// Variant colors live in palette.json: accent and chrome for window frames, ui for editor surfaces
+// and text, syntax for code, terminal for the 16 ANSI colors.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { ansiOrder } from './themes/color.mjs'
+import { vscode } from './themes/vscode.mjs'
+import { zed } from './themes/zed.mjs'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const ANSI = ['black', 'red', 'green', 'yellow', 'blue', 'magenta', 'cyan', 'white']
 const { variants } = readJson('palette.json')
 
 // Bump when the browser themes change: the stores reject an upload that reuses a version.
@@ -36,8 +38,8 @@ const OUTPUTS = {
   ...perVariant((v) => `firefox/${v.id}/manifest.json`, (v) => json(firefox(v))),
   ...perVariant((v) => `firefox/${v.id}/icon.png`, () => readFileSync(join(root, FIREFOX_LOGO))),
   [SLACK_README]: slack,
-  ...perVariant((v) => `visual-studio-code/themes/${v.id}-color-theme.json`, vscode),
-  'zed/themes/yotei.json': zed
+  ...perVariant((v) => `visual-studio-code/themes/${v.id}-color-theme.json`, (v) => json(vscode(v))),
+  'zed/themes/yotei.json': () => json(zed(variants))
 }
 
 const check = process.argv.includes('--check')
@@ -168,56 +170,12 @@ function slack() {
   return `${before}${start}\n${blocks.join('\n\n')}\n${end}${rest.slice(rest.indexOf(end) + end.length)}`
 }
 
-function vscode({ id, terminal: t }) {
-  const path = `visual-studio-code/themes/${id}-color-theme.json`
-  const theme = readJson(path)
-  Object.assign(theme.colors, {
-    'terminal.background': t.background,
-    'terminal.foreground': t.foreground,
-    'terminalCursor.foreground': t.cursor,
-    'terminal.selectionBackground': t.selectionBackground,
-    ...Object.fromEntries(ansiOrder().map((key) => [`terminal.ansi${capitalize(key)}`, t.ansi[key]]))
-  })
-  return json(theme)
-}
-
-function zed() {
-  const path = 'zed/themes/yotei.json'
-  const family = readJson(path)
-  for (const { name, terminal: t } of variants) {
-    const theme = family.themes.find((z) => z.name === name)
-    if (!theme) throw new Error(`${path} has no theme named ${name}`)
-    Object.assign(theme.style, {
-      'terminal.background': t.background,
-      'terminal.foreground': t.foreground,
-      'terminal.bright_foreground': t.ansi.brightWhite,
-      'terminal.dim_foreground': t.ansi.brightBlack,
-      'terminal.ansi.background': t.background,
-      ...Object.fromEntries(ansiOrder().map((key) => [`terminal.ansi.${snake(key)}`, t.ansi[key]]))
-    })
-  }
-  return json(family)
-}
-
 function perVariant(pathOf, render) {
   return Object.fromEntries(variants.map((v) => [pathOf(v), () => render(v)]))
 }
 
 function rgbArray(hex) {
   return hex.slice(1, 7).match(/../g).map((h) => parseInt(h, 16))
-}
-
-// black..white, then brightBlack..brightWhite: the 0-15 ANSI index order.
-function ansiOrder() {
-  return [...ANSI, ...ANSI.map((c) => `bright${capitalize(c)}`)]
-}
-
-function capitalize(s) {
-  return s[0].toUpperCase() + s.slice(1)
-}
-
-function snake(s) {
-  return s.replace(/[A-Z]/g, (c) => `_${c.toLowerCase()}`)
 }
 
 function json(value) {

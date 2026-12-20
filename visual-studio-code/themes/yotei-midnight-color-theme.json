@@ -9,7 +9,7 @@
     "activityBarBadge.background": "#4182AB",
     "activityBar.background": "#120D15",
     "breadcrumb.foreground": "#B2A7B8",
-    "button.background": "#8117c7",
+    "button.background": "#8117C7",
     "icon.foreground": "#B7C9D8",
     "menu.background": "#120D15",
     "menu.selectionBackground": "#3A006E",
@@ -75,7 +75,7 @@
         "constant.other.color"
       ],
       "settings": {
-        "foreground": "#ffffff"
+        "foreground": "#FFFFFF"
       }
     },
     {
@@ -85,7 +85,7 @@
         "invalid.illegal"
       ],
       "settings": {
-        "foreground": "#ff002b"
+        "foreground": "#FF002B"
       }
     },
     {
@@ -159,7 +159,7 @@
         "string.other.link"
       ],
       "settings": {
-        "foreground": "#f07178"
+        "foreground": "#F07178"
       }
     },
     {
@@ -199,7 +199,7 @@
         "string"
       ],
       "settings": {
-        "foreground": "#f3ff47"
+        "foreground": "#F3FF47"
       }
     },
     {
@@ -240,7 +240,7 @@
       ],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#f07178"
+        "foreground": "#F07178"
       }
     },
     {
@@ -302,7 +302,7 @@
       ],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#3a2909"
+        "foreground": "#3A2909"
       }
     },
     {
@@ -311,7 +311,7 @@
         "entity.other.attribute-name.class"
       ],
       "settings": {
-        "foreground": "#ce70fa"
+        "foreground": "#CE70FA"
       }
     },
     {
@@ -320,7 +320,7 @@
         "source.sass keyword.control"
       ],
       "settings": {
-        "foreground": "#ff8282"
+        "foreground": "#FF8282"
       }
     },
     {
@@ -460,7 +460,7 @@
         "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
       ],
       "settings": {
-        "foreground": "#f07178"
+        "foreground": "#F07178"
       }
     },
     {
@@ -527,7 +527,7 @@
       ],
       "settings": {
         "fontStyle": "italic",
-        "foreground": "#f07178"
+        "foreground": "#F07178"
       }
     },
     {
@@ -538,7 +538,7 @@
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#f07178"
+        "foreground": "#F07178"
       }
     },
     {
@@ -553,7 +553,7 @@
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#f07178"
+        "foreground": "#F07178"
       }
     },
     {

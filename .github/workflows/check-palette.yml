@@ -18,6 +18,8 @@ jobs:
         with:
           node-version: 22
       - run: node tools/build-palette.mjs --check
+      # Orca is built from the VS Code themes, so it must be rebuilt after the palette.
+      - run: node tools/build-orca-theme.mjs && git diff --exit-code -- orca
 
   # The site imports theme files from across the repo, so moving one can break its build.
   site:

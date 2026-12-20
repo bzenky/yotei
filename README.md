@@ -36,6 +36,13 @@ and search for **Yotei Theme** by **Zenky**.
 
 ## Repository
 
+Every theme is generated from [`palette.json`](palette.json). Edit the palette, then run:
+
+```sh
+node tools/build-palette.mjs
+node tools/build-orca-theme.mjs
+```
+
 Source code and theme files are available at:
 
 https://github.com/bzenky/yotei

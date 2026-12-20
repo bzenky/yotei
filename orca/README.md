@@ -32,11 +32,14 @@ orca plugin dev load path/to/this/folder
 ## Build
 
 The files in this folder are generated from the
-[VS Code themes](https://github.com/bzenky/yotei/tree/master/visual-studio-code/themes)
+[VS Code themes](https://github.com/bzenky/yotei/tree/master/visual-studio-code/themes),
+which are generated from
+[`palette.json`](https://github.com/bzenky/yotei/blob/master/palette.json)
 in [bzenky/yotei](https://github.com/bzenky/yotei). Don't edit them by hand. After
-you change a VS Code theme, rebuild and validate from that repository:
+you change the palette, rebuild and validate from that repository:
 
 ```sh
+node tools/build-palette.mjs
 node tools/build-orca-theme.mjs
 node tools/render-orca-cover.mjs
 orca plugin validate orca

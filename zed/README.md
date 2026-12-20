@@ -7,7 +7,8 @@ A theme inspired by a purple-red sky at dawn, with three variants:
 - **Yotei Dawn**: soft light backgrounds with warm accents.
 
 The themes cover Zed's interface, syntax highlighting, and integrated terminal.
-Their palettes come from the corresponding [VS Code themes](../visual-studio-code/themes/).
+`themes/yotei.json` is generated from [`palette.json`](../palette.json), the same colors as the
+[VS Code themes](../visual-studio-code/themes/). Edit the palette, then run `node tools/build-palette.mjs`.
 Syntax colors are mapped to Zed's highlight categories; language-specific
 TextMate rules do not have a direct equivalent in Zed.
 
