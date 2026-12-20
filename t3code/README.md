@@ -1,6 +1,6 @@
 # Yotei for T3 Code
 
-Yotei, Yotei Midnight, and Yotei Dawn are available in T3 Code through
+Yotei, Yotei Midnight, Yotei Dawn, and (from 1.4.0) Yotei Ghost and Yotei Ghost Light are available in T3 Code through
 [Open VSX](https://open-vsx.org/extension/Zenky/yotei). T3 Code imports the
 same theme files used by the VS Code extension:
 
@@ -9,6 +9,8 @@ same theme files used by the VS Code extension:
 | Yotei | Dark | [yotei-color-theme.json](../visual-studio-code/themes/yotei-color-theme.json) |
 | Yotei Midnight | Dark | [yotei-midnight-color-theme.json](../visual-studio-code/themes/yotei-midnight-color-theme.json) |
 | Yotei Dawn | Light | [yotei-dawn-color-theme.json](../visual-studio-code/themes/yotei-dawn-color-theme.json) |
+| Yotei Ghost | Dark | [yotei-ghost-color-theme.json](../visual-studio-code/themes/yotei-ghost-color-theme.json) |
+| Yotei Ghost Light | Light | [yotei-ghost-light-color-theme.json](../visual-studio-code/themes/yotei-ghost-light-color-theme.json) |
 
 T3 Code converts VS Code colors into its own app palette. The result can
 differ from VS Code, and this package does not change T3 Code's layout.
@@ -19,8 +21,7 @@ See [T3 Code's appearance documentation](https://github.com/pingdotgg/t3code/blo
 1. In T3 Code on web or desktop, open **Settings → Appearance**.
 2. Open the theme import dialog and search for **Yotei**.
 3. Choose **Yotei Theme** by **Zenky** (`Zenky.yotei`) from Open VSX.
-4. Import Yotei, Yotei Midnight, and Yotei Dawn, then select the variant you
-   want for its corresponding light or dark appearance.
+4. Import the variants you want, then select one for its corresponding light or dark appearance.
 
 ## Install from a file
 
@@ -36,7 +37,7 @@ Use this method to import a variant directly:
 ## Publish to Open VSX
 
 Publish the existing extension in `visual-studio-code/`; it contains all
-three variants. Keep its `Zenky.yotei` extension ID so the same package can
+five variants. Keep its `Zenky.yotei` extension ID so the same package can
 serve both VS Code and T3 Code.
 
 ### Set up the publisher account
@@ -80,11 +81,11 @@ cd visual-studio-code
 npm run package
 ```
 
-The command creates `yotei-1.3.0.vsix` for the current package version.
+The command creates `yotei-1.4.0.vsix` for the current package version.
 Review the package, then publish that exact artifact with `OVSX_PAT` set:
 
 ```sh
-npx --yes ovsx@1.4.0 publish ./yotei-1.3.0.vsix
+npx --yes ovsx@1.4.0 publish ./yotei-1.4.0.vsix
 ```
 
 For subsequent releases, update the package version and changelog, then

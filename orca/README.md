@@ -1,12 +1,14 @@
 # Yotei for Orca
 
-A purple-red dawn palette for [Orca](https://www.onorca.dev), with three variants:
+A purple-red dawn palette for [Orca](https://www.onorca.dev), with five variants:
 
 | Theme | Base | Appearance |
 | --- | --- | --- |
 | Yotei | Dark | Original dark palette |
 | Yotei Midnight | Dark | Deeper dark palette |
 | Yotei Dawn | Light | Soft light palette |
+| Yotei Ghost | Dark | Golden amber and crimson on ink black |
+| Yotei Ghost Light | Light | Ink and dark amber on paper white |
 
 Each theme colors the app, the code editor (syntax colors), and the terminal.
 
@@ -19,8 +21,9 @@ open **Settings → Appearance** and pick a variant.
 
 1. Open **Settings → Plugins** and turn on plugins.
 2. Choose **Development folders…** and add this folder.
-3. Open **Settings → Appearance** and pick **Yotei** or **Yotei Midnight** as the
-   dark theme, or **Yotei Dawn** as the light theme. The matching terminal colors
+3. Open **Settings → Appearance** and pick **Yotei**, **Yotei Midnight**, or
+   **Yotei Ghost** as the dark theme, or **Yotei Dawn** or
+   **Yotei Ghost Light** as the light theme. The matching terminal colors
    are offered next to each theme.
 
 You can also load the folder from a terminal:

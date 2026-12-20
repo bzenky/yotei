@@ -1,10 +1,12 @@
 # Yotei for Zed
 
-A theme inspired by a purple-red sky at dawn, with three variants:
+A theme inspired by a purple-red sky at dawn, with five variants:
 
 - **Yotei**: the original warm purple palette.
 - **Yotei Midnight**: deeper backgrounds with the original accents.
 - **Yotei Dawn**: soft light backgrounds with warm accents.
+- **Yotei Ghost**: golden amber and crimson on ink black, inspired by the colors of Ghost of Yōtei.
+- **Yotei Ghost Light**: the light version of Yotei Ghost, with ink and dark amber on paper white.
 
 The themes cover Zed's interface, syntax highlighting, and integrated terminal.
 `themes/yotei.json` is generated from [`palette.json`](../palette.json), the same colors as the
@@ -19,8 +21,8 @@ This extension has not yet been published to Zed's extension registry.
 1. Clone or download this repository.
 2. Open the command palette in Zed and run **zed: install dev extension**.
 3. Select this repository's `zed/` directory, which contains `extension.toml`.
-4. Run **theme selector: toggle** and choose **Yotei**, **Yotei Midnight**, or
-   **Yotei Dawn**.
+4. Run **theme selector: toggle** and choose **Yotei**, **Yotei Midnight**,
+   **Yotei Dawn**, **Yotei Ghost**, or **Yotei Ghost Light**.
 
 See Zed's [local extension instructions](https://zed.dev/docs/extensions/developing-extensions)
 for troubleshooting.
@@ -31,7 +33,7 @@ Zed publishes extensions after accepting a pull request to
 [`zed-industries/extensions`](https://github.com/zed-industries/extensions).
 This repository can host the extension in its `zed/` subdirectory.
 
-1. Test all three variants inside Zed. Check editor text, syntax colors, the
+1. Test all five variants inside Zed. Check editor text, syntax colors, the
    project panel, tabs, menus, search, selections, diagnostics, and terminal
    colors. Test the exact commit you plan to submit.
 2. Commit and push the extension to a branch in the public Yotei repository.
@@ -50,7 +52,7 @@ This repository can host the extension in its `zed/` subdirectory.
    [yotei-theme]
    submodule = "extensions/yotei-theme"
    path = "zed"
-   version = "0.1.0"
+   version = "0.2.0"
    ```
 
 7. Run `pnpm sort-extensions` in the registry checkout, commit the registry

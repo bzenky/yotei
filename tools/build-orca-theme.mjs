@@ -18,13 +18,13 @@ const PLUGIN = {
   id: 'yotei-theme',
   name: 'Yotei',
   // Bump for every release: Orca never reinstalls a released version with different files.
-  version: '1.3.2',
+  version: '1.4.0',
   execution: 'data',
-  description: 'Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight and Yotei Dawn, with matching syntax and terminal colors.',
+  description: 'Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight, Yotei Dawn, Yotei Ghost and Yotei Ghost Light, with matching syntax and terminal colors.',
   license: 'MIT',
   repository: 'https://github.com/bzenky/yotei',
   icon: 'images/icon.png',
-  cover: { path: 'images/cover.png', alt: 'Yotei, Yotei Midnight and Yotei Dawn in an editor with a terminal' },
+  cover: { path: 'images/cover.png', alt: 'Yotei, Yotei Midnight, Yotei Dawn, Yotei Ghost and Yotei Ghost Light in an editor with a terminal' },
   engines: { orca: '>=1.4.246' }
 }
 

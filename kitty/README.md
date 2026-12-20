@@ -1,12 +1,14 @@
 # Yotei for Kitty
 
-A purple-red dawn palette for Kitty, with three variants:
+A purple-red dawn palette for Kitty, with five variants:
 
 | Theme | File | Appearance |
 | --- | --- | --- |
 | Yotei | [`yotei.conf`](yotei.conf) | Original dark palette |
 | Yotei Midnight | [`yotei-midnight.conf`](yotei-midnight.conf) | Deeper dark palette |
 | Yotei Dawn | [`yotei-dawn.conf`](yotei-dawn.conf) | Soft light palette |
+| Yotei Ghost | [`yotei-ghost.conf`](yotei-ghost.conf) | Golden amber and crimson on ink black |
+| Yotei Ghost Light | [`yotei-ghost-light.conf`](yotei-ghost-light.conf) | Ink and dark amber on paper white |
 
 Each theme includes terminal text, background, cursor, selection, all 16 ANSI
 colors, tabs, and window borders. Terminal palettes match the corresponding
@@ -47,6 +49,8 @@ mkdir -p ~/.config/kitty/themes
 cp kitty/yotei.conf ~/.config/kitty/themes/"Yotei.conf"
 cp kitty/yotei-midnight.conf ~/.config/kitty/themes/"Yotei Midnight.conf"
 cp kitty/yotei-dawn.conf ~/.config/kitty/themes/"Yotei Dawn.conf"
+cp kitty/yotei-ghost.conf ~/.config/kitty/themes/"Yotei Ghost.conf"
+cp kitty/yotei-ghost-light.conf ~/.config/kitty/themes/"Yotei Ghost Light.conf"
 ```
 
 If your Kitty configuration uses a different directory, use its `themes/`
@@ -68,16 +72,18 @@ After copying the files as above, add one include to your `kitty.conf`:
 include themes/Yotei.conf
 ```
 
-Use `themes/Yotei Midnight.conf` or `themes/Yotei Dawn.conf` for another variant.
+Use `themes/Yotei Midnight.conf`, `themes/Yotei Dawn.conf`,
+`themes/Yotei Ghost.conf`, or `themes/Yotei Ghost Light.conf` for another variant.
 Place the include after any other color settings so Yotei takes precedence.
 Restart Kitty to apply it.
 
 ## Public theme collection
 
-All three variants are published in
+Yotei, Yotei Midnight, and Yotei Dawn are published in
 [`kovidgoyal/kitty-themes`](https://github.com/kovidgoyal/kitty-themes), following
 the merge of [the Yotei submission](https://github.com/kovidgoyal/kitty-themes/pull/202).
-The collection updates independently of Kitty releases.
+The collection updates independently of Kitty releases. Yotei Ghost and Yotei
+Ghost Light are not in it yet, so install them from this repository.
 
 See Kitty's [theme instructions](https://sw.kovidgoyal.net/kitty/kittens/themes/)
 and [color configuration reference](https://sw.kovidgoyal.net/kitty/conf/#color-scheme).

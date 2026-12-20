@@ -64,6 +64,14 @@ const themeFiles = [
   {
     source: "Visual Studio Code",
     path: new URL("../../../visual-studio-code/themes/yotei-dawn-color-theme.json", import.meta.url)
+  },
+  {
+    source: "Visual Studio Code",
+    path: new URL("../../../visual-studio-code/themes/yotei-ghost-color-theme.json", import.meta.url)
+  },
+  {
+    source: "Visual Studio Code",
+    path: new URL("../../../visual-studio-code/themes/yotei-ghost-light-color-theme.json", import.meta.url)
   }
 ];
 
@@ -83,6 +91,16 @@ const themeMetadata: Record<string, typeof defaultThemeMetadata> = {
     description:
       "A soft light take on Yotei, inspired by the first warm colors of dawn and built for brighter editor sessions.",
     paletteLabel: "Dawn palette"
+  },
+  "yotei-ghost": {
+    description:
+      "A dark variant in golden amber, ink black, and crimson, inspired by the colors of Ghost of Yōtei.",
+    paletteLabel: "Ghost palette"
+  },
+  "yotei-ghost-light": {
+    description:
+      "The light version of Yotei Ghost, with ink and dark amber on paper white, inspired by the colors of Ghost of Yōtei.",
+    paletteLabel: "Ghost Light palette"
   }
 };
 

@@ -100,8 +100,8 @@ function page() {
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   *{box-sizing:border-box}html,body{margin:0;width:${WIDTH}px;height:${HEIGHT}px;overflow:hidden}
   body{font-family:'Segoe UI',Arial,sans-serif;background:radial-gradient(120% 90% at 85% 100%,${first['--ring']}cc 0%,${first['--primary']}aa 35%,${first['--sidebar']} 75%)}
-  .window{position:absolute;width:1180px;height:780px;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--background);color:var(--foreground);box-shadow:0 30px 70px #0007;transform:scale(.64);transform-origin:top left}
-  .window:nth-child(1){left:60px;top:60px}.window:nth-child(2){left:422px;top:250px}.window:nth-child(3){left:785px;top:440px}
+  .window{position:absolute;width:1180px;height:780px;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--background);color:var(--foreground);box-shadow:0 30px 70px #0007;transform:scale(.43);transform-origin:top left}
+  .window:nth-child(-n+3){top:150px}.window:nth-child(n+4){top:515px}.window:nth-child(1){left:20px}.window:nth-child(2){left:546px}.window:nth-child(3){left:1073px}.window:nth-child(4){left:283px}.window:nth-child(5){left:810px}
   header{height:40px;background:var(--card);border-bottom:1px solid var(--border);display:flex;align-items:center;padding:0 18px;font-size:14px}
   .brand{font-weight:600;letter-spacing:.3px}.theme-name{margin-left:auto;color:var(--muted-foreground);font-size:13px}
   .workspace{display:flex;height:calc(100% - 40px)}

@@ -1,5 +1,11 @@
 # Change Log
 
+## [1.4.0]
+
+- New theme variants available:
+    - Yotei Ghost (a dark variant in golden amber, ink black, and crimson, inspired by the colors of Ghost of Yōtei)
+    - Yotei Ghost Light (the light version of Yotei Ghost, with ink and dark amber on paper white)
+
 ## [1.3.1]
 
 - Terminal colors for Yotei and Yotei Midnight:

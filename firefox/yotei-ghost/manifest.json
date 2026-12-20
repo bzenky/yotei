@@ -1,0 +1,29 @@
+{
+  "name": "Yotei Ghost",
+  "manifest_version": 2,
+  "version": "3.1",
+  "description": "Yotei Ghost, a theme inspired by golden ginkgo leaves, black ink and crimson.",
+  "theme": {
+    "images": {
+      "theme_frame": "icon.png"
+    },
+    "colors": {
+      "frame": "#0D0D0E",
+      "toolbar": "#141414",
+      "tab_selected": "#141414",
+      "tab_text": "#DC991C",
+      "tab_background_text": "#AA8C5E",
+      "tab_line": "#D4505F",
+      "bookmark_text": "#DC991C",
+      "toolbar_field": "#25221D",
+      "toolbar_field_text": "#F4F0E8",
+      "popup": "#141414",
+      "popup_text": "#F4F0E8"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yotei-ghost@zenky"
+    }
+  }
+}

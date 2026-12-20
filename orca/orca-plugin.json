@@ -2,15 +2,15 @@
   "manifestVersion": 2,
   "id": "yotei-theme",
   "name": "Yotei",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "execution": "data",
-  "description": "Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight and Yotei Dawn, with matching syntax and terminal colors.",
+  "description": "Dark theme inspired by a purple/red sky at dawn. Yotei, Yotei Midnight, Yotei Dawn, Yotei Ghost and Yotei Ghost Light, with matching syntax and terminal colors.",
   "license": "MIT",
   "repository": "https://github.com/bzenky/yotei",
   "icon": "images/icon.png",
   "cover": {
     "path": "images/cover.png",
-    "alt": "Yotei, Yotei Midnight and Yotei Dawn in an editor with a terminal"
+    "alt": "Yotei, Yotei Midnight, Yotei Dawn, Yotei Ghost and Yotei Ghost Light in an editor with a terminal"
   },
   "engines": {
     "orca": ">=1.4.246"
@@ -31,6 +31,16 @@
         "id": "yotei-dawn",
         "title": "Yotei Dawn",
         "path": "themes/yotei-dawn.json"
+      },
+      {
+        "id": "yotei-ghost",
+        "title": "Yotei Ghost",
+        "path": "themes/yotei-ghost.json"
+      },
+      {
+        "id": "yotei-ghost-light",
+        "title": "Yotei Ghost Light",
+        "path": "themes/yotei-ghost-light.json"
       }
     ],
     "terminalThemes": [
@@ -48,6 +58,16 @@
         "id": "yotei-dawn",
         "title": "Yotei Dawn",
         "path": "terminal/yotei-dawn.json"
+      },
+      {
+        "id": "yotei-ghost",
+        "title": "Yotei Ghost",
+        "path": "terminal/yotei-ghost.json"
+      },
+      {
+        "id": "yotei-ghost-light",
+        "title": "Yotei Ghost Light",
+        "path": "terminal/yotei-ghost-light.json"
       }
     ]
   },

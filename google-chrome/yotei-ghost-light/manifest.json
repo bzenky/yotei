@@ -1,0 +1,75 @@
+{
+  "name": "Yotei Ghost Light",
+  "version": "2.1",
+  "description": "Yotei Ghost Light, a theme inspired by golden ginkgo leaves and black ink on white paper.",
+  "manifest_version": 3,
+  "theme": {
+    "colors": {
+      "frame": [
+        230,
+        221,
+        209
+      ],
+      "frame_inactive": [
+        230,
+        221,
+        209
+      ],
+      "toolbar": [
+        249,
+        249,
+        243
+      ],
+      "background_tab": [
+        244,
+        240,
+        232
+      ],
+      "background_tab_inactive": [
+        244,
+        240,
+        232
+      ],
+      "tab_text": [
+        140,
+        91,
+        38
+      ],
+      "tab_background_text": [
+        114,
+        94,
+        61
+      ],
+      "bookmark_text": [
+        140,
+        91,
+        38
+      ],
+      "omnibox_background": [
+        244,
+        240,
+        232
+      ],
+      "omnibox_text": [
+        31,
+        28,
+        22
+      ],
+      "ntp_background": [
+        249,
+        249,
+        243
+      ],
+      "ntp_text": [
+        31,
+        28,
+        22
+      ],
+      "ntp_link": [
+        140,
+        91,
+        38
+      ]
+    }
+  }
+}

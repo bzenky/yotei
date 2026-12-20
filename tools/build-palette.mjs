@@ -6,7 +6,8 @@
 //   node tools/build-palette.mjs --check   exit 1 if any file is out of date
 // Orca reads the VS Code themes, so run node tools/build-orca-theme.mjs afterwards.
 // Variant colors live in palette.json: accent and chrome for window frames, ui for editor surfaces
-// and text, syntax for code, terminal for the 16 ANSI colors.
+// and text, syntax for code, terminal for the 16 ANSI colors. A variant that isn't about the dawn
+// sets inspiration, which replaces it in the store descriptions.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -25,7 +26,9 @@ const FIREFOX_VERSION = '3.1'
 const FIREFOX_IDS = {
   yotei: '{37831bad-2f2c-49f2-869c-2ff7a3b8f45c}',
   'yotei-midnight': 'yotei-midnight@zenky',
-  'yotei-dawn': 'yotei-dawn@zenky'
+  'yotei-dawn': 'yotei-dawn@zenky',
+  'yotei-ghost': 'yotei-ghost@zenky',
+  'yotei-ghost-light': 'yotei-ghost-light@zenky'
 }
 const FIREFOX_LOGO = 'firefox/yotei/icon.png'
 const SLACK_README = 'slack/README.md'
@@ -60,12 +63,12 @@ if (check && stale.length) {
 }
 console.log(stale.length ? `Updated ${stale.join(', ')}` : 'All palette outputs up to date')
 
-function kitty({ name, terminal: t, accent, chrome }) {
+function kitty({ name, inspiration = 'a purple-red sky at dawn', terminal: t, accent, chrome }) {
   const lines = [
     `## name: ${name}`,
     '## author: Zenky',
     '## license: MIT',
-    `## blurb: ${name}, inspired by a purple-red sky at dawn.`,
+    `## blurb: ${name}, inspired by ${inspiration}.`,
     '',
     `background ${t.background}`,
     `foreground ${t.foreground}`,
@@ -105,7 +108,7 @@ function windowsTerminal({ name, terminal: t }) {
 
 // Chrome themes take colors as [r, g, b] arrays. Frame is the tab strip, toolbar is the toolbar
 // and the active tab, background_tab is the inactive tabs.
-function chrome({ name, terminal: t, accent, chrome: c }) {
+function chrome({ name, inspiration = 'a purple/red sky at dawn', terminal: t, accent, chrome: c }) {
   const colors = {
     frame: c.tabBar,
     frame_inactive: c.tabBar,
@@ -124,18 +127,18 @@ function chrome({ name, terminal: t, accent, chrome: c }) {
   return {
     name,
     version: CHROME_VERSION,
-    description: `${name}, a theme inspired by a purple/red sky at dawn.`,
+    description: `${name}, a theme inspired by ${inspiration}.`,
     manifest_version: 3,
     theme: { colors: Object.fromEntries(Object.entries(colors).map(([key, hex]) => [key, rgbArray(hex)])) }
   }
 }
 
-function firefox({ id, name, terminal: t, accent, chrome: c }) {
+function firefox({ id, name, inspiration = 'a purple/red sky at dawn', terminal: t, accent, chrome: c }) {
   return {
     name,
     manifest_version: 2,
     version: FIREFOX_VERSION,
-    description: `${name}, a theme inspired by a purple/red sky at dawn.`,
+    description: `${name}, a theme inspired by ${inspiration}.`,
     theme: {
       images: { theme_frame: 'icon.png' },
       colors: {

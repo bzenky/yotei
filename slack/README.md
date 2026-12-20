@@ -36,4 +36,16 @@
 ```
 #FFF7FB,#E9C6DD,#8117C7,#9F3BBF
 ```
+
+**Yotei Ghost**
+
+```
+#141414,#37322A,#DC991C,#D5A4B5
+```
+
+**Yotei Ghost Light**
+
+```
+#F9F9F3,#D8CEC0,#8C5B26,#7F5FB0
+```
 <!-- end generated -->

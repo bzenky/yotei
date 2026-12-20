@@ -41,7 +41,8 @@ All instructions can be found at [INSTALL.md](./INSTALL.md).
 
 ## T3 Code
 
-This package includes Yotei, Yotei Midnight, and Yotei Dawn. T3 Code can
+This package includes Yotei, Yotei Midnight, Yotei Dawn, Yotei Ghost, and
+Yotei Ghost Light. T3 Code can
 import the VS Code theme JSON files from this repository. The package is
 also published to Open VSX as `Zenky.yotei` for T3 Code's theme search.
 

@@ -7,13 +7,13 @@ interface Props {
 }
 
 const {
-  title = "Yotei — Three palettes for your workspace",
-  description = "Explore Yotei, Midnight, and Dawn: three palettes inspired by the colors of dawn. Preview real syntax highlighting and find themes for your editor and terminal."
+  title = "Yotei — Five palettes for your workspace",
+  description = "Explore Yotei, Midnight, Dawn, Ghost, and Ghost Light: five palettes for your workspace. Preview real syntax highlighting and find themes for your editor and terminal."
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const socialImageURL = new URL("/og-image.png", Astro.site);
-const socialImageAlt = "Yotei, Yotei Midnight, and Yotei Dawn editor previews showing the three theme palettes.";
+const socialImageAlt = "Yotei, Yotei Midnight, and Yotei Dawn editor previews showing three of the theme palettes.";
 ---
 
 <!doctype html>
