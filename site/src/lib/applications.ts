@@ -83,7 +83,7 @@ export const applications: ApplicationTheme[] = [
     name: "T3 Code",
     slug: "t3code",
     category: "editor",
-    description: "Yotei, Midnight, and Dawn are available through Open VSX. Import them in Settings → Appearance.",
+    description: "All five variants are available through Open VSX. Import them in Settings → Appearance.",
     installPath: "t3code/",
     storeUrl: "https://open-vsx.org/extension/Zenky/yotei",
     colors: {

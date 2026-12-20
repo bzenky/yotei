@@ -30,15 +30,15 @@ Yotei, Yotei Midnight, and Yotei Dawn are available in Kitty's public theme
 collection. Run `kitten themes --cache-age 0` inside Kitty, then search for
 **Yotei**. No Kitty update is needed.
 
-Yotei, Yotei Midnight, and Yotei Dawn are also available in T3 Code through
-Open VSX. Open **Settings → Appearance**, choose the theme import option,
-and search for **Yotei Theme** by **Zenky**.
+All five variants are available in T3 Code through Open VSX. Open
+**Settings → Appearance**, choose the theme import option, and search for
+**Yotei Theme** by **Zenky**.
 
 **Yotei Ghost** is a dark variant in golden amber, ink black, and crimson,
 inspired by the colors of *Ghost of Yōtei*. **Yotei Ghost Light** is its light
 version, with ink and dark amber on paper white. Yotei is an independent project, not
-affiliated with the game. Until the stores carry them, install both from this
-repository with each application's guide.
+affiliated with the game. Both are available for VS Code, T3 Code, and Orca. For the
+other applications, install them from this repository with each application's guide.
 
 ## Repository
 
